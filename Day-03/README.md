@@ -1,4 +1,4 @@
-# Shell Scripting – Day 02 - Functions & intermediate Concepts
+# Shell Scripting – Day 03 - Functions & intermediate Concepts
 
 Writing cleaner, reusable scripts — learning functions, strict mode, and real-world patterns.
 
