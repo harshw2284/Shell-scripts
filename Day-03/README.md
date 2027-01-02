@@ -106,7 +106,9 @@ echo "This line will never execute"
 **Document**: What does each flag do ?
 
 `set -e` → exit immediately on any command failure
+
 `set -u` → treat undefined variables as errors
+
 `set -o pipefail` → treat undefined variables as errors
 
 ---
