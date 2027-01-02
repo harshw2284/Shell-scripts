@@ -161,5 +161,6 @@ fi
 * Read: `read -p "Enter name: " NAME`
 * If syntax: `if [ condition ]; then ... elif ... else ... fi`
 * File check: `if [ -f filename ]; then`
+* `-z` checks whether a string is empty (has a length of zero).
 
 ---
